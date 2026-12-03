@@ -1,64 +1,66 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ru" data-bs-theme="dark">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Contact &amp; Studio Inquiries | Nordic &amp; Co. Architecture</title>
-  <meta name="description" content="Initiate a dialogue with Nordic & Co. Architecture. Contact our Copenhagen studio or Berlin atelier to discuss your residential or commercial commission.">
-  <meta name="theme-color" content="#FAF9F6">
+  <title>Контакты и офис в Бишкеке | ALA-TOO ARCH</title>
+  <meta name="description" content="Контакты архитектурного бюро ALA-TOO ARCH в Бишкеке: пр. Чингиза Айтматова, 56, офис 402. Запись на консультацию с главным архитектором.">
+  <meta name="theme-color" content="#1F1F1F">
 
-  <!-- Google Fonts: Cormorant Garamond & Plus Jakarta Sans -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%231F1F1F'/><rect x='22' y='22' width='56' height='56' stroke='%23C5A47E' stroke-width='8' fill='none'/><rect x='42' y='42' width='16' height='16' fill='%23C5A47E'/></svg>">
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-  <!-- Bootstrap 5.3.3 CSS -->
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
-
-  <!-- Bootstrap Icons 1.11.3 -->
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
-
-  <!-- Custom Stylesheet -->
-  <link rel="stylesheet" href="style.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-  <!-- Sticky Scandinavian Header -->
-  <header>
-    <nav class="navbar navbar-expand-lg sticky-top nordic-navbar" id="nordicNavbar">
+  <!-- ==================== HEADER ==================== -->
+  <header class="arch-header" id="archHeader">
+    <nav class="navbar navbar-expand-lg navbar-dark arch-navbar">
       <div class="container">
-        <!-- Studio Logo -->
-        <a class="navbar-brand d-flex flex-column" href="index.html">
-          <span class="brand-monogram">NORDIC &amp; CO.</span>
-          <span class="brand-subtext">Architecture &amp; Interiors</span>
+        <a class="navbar-brand brand-logo" href="index.html">
+          <span class="brand-square"></span>
+          <span>
+            <span class="brand-name">ALA-TOO ARCH</span>
+            <span class="brand-sub">Архитектура &amp; Интерьеры</span>
+          </span>
         </a>
 
-        <!-- Mobile Toggle Button -->
-        <button class="navbar-toggler border-0 shadow-none p-0" type="button" data-bs-toggle="collapse" data-bs-target="#nordicNavContent" aria-controls="nordicNavContent" aria-expanded="false" aria-label="Toggle navigation">
-          <i class="bi bi-list fs-1 text-dark"></i>
+        <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#archNavbarMenu" aria-controls="archNavbarMenu" aria-expanded="false" aria-label="Открыть меню">
+          <i class="bi bi-list fs-2 text-gold"></i>
         </button>
 
-        <!-- Navigation Links & Action Button -->
-        <div class="collapse navbar-collapse" id="nordicNavContent">
-          <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-lg-3">
+        <div class="collapse navbar-collapse" id="archNavbarMenu">
+          <ul class="navbar-nav mx-auto mb-3 mb-lg-0 gap-lg-2">
             <li class="nav-item">
-              <a class="nav-link" href="index.html">Home</a>
+              <a class="nav-link" href="index.html">Главная</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link" href="projects.html">Portfolio</a>
+              <a class="nav-link" href="projects.html">Проекты</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link" href="services.html">Services &amp; Calculator</a>
+              <a class="nav-link" href="services.html">Услуги и цены</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link active" href="contact.html">Contact</a>
+              <a class="nav-link active" aria-current="page" href="contact.html">Контакты</a>
             </li>
           </ul>
 
-          <div class="d-flex align-items-center gap-3">
-            <a href="contact.html" class="btn btn-nordic-dark d-none d-sm-inline-flex">
-              <span>Book Consultation</span>
-              <i class="bi bi-arrow-right"></i>
+          <div class="d-flex flex-column flex-lg-row align-items-lg-center gap-2 gap-xl-3">
+            <a href="tel:+996555789012" class="header-phone-link me-lg-1">
+              <i class="bi bi-telephone text-gold me-2"></i>+996 (555) 78-90-12
+            </a>
+            <button type="button" class="btn-arch-outline btn-arch-sm" data-bs-toggle="modal" data-bs-target="#quickLeadModal">
+              Обсудить проект
+            </button>
+            <a href="cabinet.html" class="btn-arch-outline btn-arch-sm" id="headerCabinetBtn">
+              <i class="bi bi-person text-gold"></i>
+              <span class="cabinet-btn-label">Личный кабинет</span>
             </a>
           </div>
         </div>
@@ -66,278 +68,247 @@
     </nav>
   </header>
 
-  <!-- Page Header Banner -->
-  <section class="page-header-banner">
-    <div class="container">
-      <div class="tracking-widest-nordic text-terracotta mb-2">Commissions &amp; Dialogue</div>
-      <h1 class="page-title">Connect with Our Studios</h1>
-      <p class="page-lead">
-        We welcome architectural commissions across Scandinavia, Central Europe, and internationally. Schedule an introductory conversation with our partners in Copenhagen or Berlin.
-      </p>
-    </div>
-  </section>
-
-  <!-- Main Contact Section -->
-  <section class="py-5">
-    <div class="container py-3">
-      <div class="row g-5">
-        
-        <!-- Left Column: Consultation Form -->
-        <div class="col-lg-7">
-          <div class="bg-white p-4 p-md-5 border border-subtle-color rounded-1 shadow-sm">
-            
-            <div class="tracking-widest-nordic text-terracotta mb-2">Project Brief</div>
-            <h3 class="font-serif mb-4">Request an Architectural Consultation</h3>
-            
-            <!-- Success Alert (Hidden until submission) -->
-            <div class="alert alert-success d-none mb-4 p-4 border border-success-subtle rounded-1" id="contactSuccessAlert" role="alert"></div>
-
-            <form id="consultationForm" novalidate>
-              
-              <!-- Full Name -->
-              <div class="mb-3">
-                <label for="contactName" class="form-nordic-label">Full Name &bull; Title *</label>
-                <input type="text" class="form-control form-nordic-input" id="contactName" placeholder="e.g. Henrik Lindqvist" required>
-                <div class="invalid-feedback extra-small text-danger">Please enter your full name.</div>
-              </div>
-
-              <!-- Email & Phone Row -->
-              <div class="row g-3 mb-3">
-                <div class="col-md-6">
-                  <label for="contactEmail" class="form-nordic-label">Email Address *</label>
-                  <input type="email" class="form-control form-nordic-input" id="contactEmail" placeholder="name@domain.com" required>
-                  <div class="invalid-feedback extra-small text-danger">Please provide a valid email address.</div>
-                </div>
-                <div class="col-md-6">
-                  <label for="contactPhone" class="form-nordic-label">Phone Number *</label>
-                  <input type="tel" class="form-control form-nordic-input" id="contactPhone" placeholder="+45 00 00 00 00" required>
-                  <div class="invalid-feedback extra-small text-danger">Please provide a telephone number.</div>
-                </div>
-              </div>
-
-              <!-- Project Typology & Floor Area -->
-              <div class="row g-3 mb-3">
-                <div class="col-md-6">
-                  <label for="contactType" class="form-nordic-label">Project Typology</label>
-                  <select class="form-select form-nordic-input" id="contactType">
-                    <option value="residential" selected>Private Residential Villa</option>
-                    <option value="interior">Minimalist Interior Renovation</option>
-                    <option value="commercial">Commercial &amp; Workplace</option>
-                    <option value="hospitality">Boutique Hospitality</option>
-                    <option value="other">Masterplanning / Other</option>
-                  </select>
-                </div>
-                <div class="col-md-6">
-                  <label for="contactArea" class="form-nordic-label">Approximate Area (m²)</label>
-                  <input type="number" class="form-control form-nordic-input" id="contactArea" placeholder="e.g. 250">
-                </div>
-              </div>
-
-              <!-- Estimated Budget Bracket -->
-              <div class="mb-3">
-                <label for="contactBudget" class="form-nordic-label">Target Investment / Construction Budget</label>
-                <select class="form-select form-nordic-input" id="contactBudget">
-                  <option value="250k-500k">€250,000 – €500,000</option>
-                  <option value="500k-1m" selected>€500,000 – €1,000,000</option>
-                  <option value="1m-2.5m">€1,000,000 – €2,500,000</option>
-                  <option value="2.5m+">€2,500,000+ (Significant Estate)</option>
-                </select>
-              </div>
-
-              <!-- Message / Site Details -->
-              <div class="mb-4">
-                <label for="contactMessage" class="form-nordic-label">Site Details &amp; Architectural Objectives *</label>
-                <textarea class="form-control form-nordic-input" id="contactMessage" rows="5" placeholder="Describe the site location, current property status, desired timeline, or any specific material aspirations..." required></textarea>
-                <div class="invalid-feedback extra-small text-danger">Please outline your project description.</div>
-              </div>
-
-              <!-- Submit Button -->
-              <button type="submit" class="btn btn-nordic-dark w-100 py-3" id="submitContactBtn">
-                <span>Submit Architectural Brief</span>
-                <i class="bi bi-send ms-2"></i>
-              </button>
-
-              <div class="extra-small text-muted text-center mt-3">
-                <i class="bi bi-shield-check me-1 text-terracotta"></i> We respect privacy. All commission inquiries are held strictly confidential.
-              </div>
-
-            </form>
-
-          </div>
-        </div>
-
-        <!-- Right Column: Offices in Copenhagen & Berlin -->
-        <div class="col-lg-5">
-          <div class="d-flex flex-column gap-4">
-            
-            <!-- Copenhagen Office Card -->
-            <div class="contact-office-card">
-              <div class="d-flex justify-content-between align-items-baseline mb-2">
-                <span class="tracking-widest-nordic text-terracotta">Head Studio</span>
-                <span class="badge bg-stone-soft text-dark border">Danmark</span>
-              </div>
-              <h4 class="font-serif fw-bold mb-3">Copenhagen Studio</h4>
-              
-              <div class="mb-3 text-secondary small">
-                <div class="d-flex align-items-start gap-2 mb-2">
-                  <i class="bi bi-geo-alt text-terracotta fs-5 mt-n1"></i>
-                  <span>Bredgade 42, 1260 København K, Denmark</span>
-                </div>
-                <div class="d-flex align-items-center gap-2 mb-2">
-                  <i class="bi bi-telephone text-terracotta"></i>
-                  <a href="tel:+4533128840" class="text-secondary">+45 33 12 88 40</a>
-                </div>
-                <div class="d-flex align-items-center gap-2 mb-2">
-                  <i class="bi bi-envelope text-terracotta"></i>
-                  <a href="mailto:cph@nordic-architecture.com" class="text-secondary">cph@nordic-architecture.com</a>
-                </div>
-                <div class="d-flex align-items-center gap-2">
-                  <i class="bi bi-clock text-terracotta"></i>
-                  <span>Monday – Friday: 09:00 – 18:00 CET</span>
-                </div>
-              </div>
-
-              <div class="p-2 px-3 bg-stone-soft border border-subtle-color extra-small text-muted">
-                Visitors by appointment. Located 5 minutes from Kongens Nytorv.
-              </div>
-            </div>
-
-            <!-- Berlin Office Card -->
-            <div class="contact-office-card">
-              <div class="d-flex justify-content-between align-items-baseline mb-2">
-                <span class="tracking-widest-nordic text-terracotta">Central Europe Atelier</span>
-                <span class="badge bg-stone-soft text-dark border">Deutschland</span>
-              </div>
-              <h4 class="font-serif fw-bold mb-3">Berlin Atelier</h4>
-              
-              <div class="mb-3 text-secondary small">
-                <div class="d-flex align-items-start gap-2 mb-2">
-                  <i class="bi bi-geo-alt text-terracotta fs-5 mt-n1"></i>
-                  <span>Auguststraße 19, 10117 Berlin-Mitte, Germany</span>
-                </div>
-                <div class="d-flex align-items-center gap-2 mb-2">
-                  <i class="bi bi-telephone text-terracotta"></i>
-                  <a href="tel:+493028876410" class="text-secondary">+49 30 28 87 64 10</a>
-                </div>
-                <div class="d-flex align-items-center gap-2 mb-2">
-                  <i class="bi bi-envelope text-terracotta"></i>
-                  <a href="mailto:berlin@nordic-architecture.com" class="text-secondary">berlin@nordic-architecture.com</a>
-                </div>
-                <div class="d-flex align-items-center gap-2">
-                  <i class="bi bi-clock text-terracotta"></i>
-                  <span>Monday – Friday: 09:00 – 18:00 CET</span>
-                </div>
-              </div>
-
-              <div class="p-2 px-3 bg-stone-soft border border-subtle-color extra-small text-muted">
-                Material library and physical prototyping workshop.
-              </div>
-            </div>
-
-            <!-- Architectural Map Coordinates Visual Box -->
-            <div class="bg-white p-4 border border-subtle-color rounded-1">
-              <span class="tracking-widest-nordic text-muted mb-2 d-block">Geographic Reach</span>
-              <div class="d-flex justify-content-between align-items-center border-bottom border-subtle-color pb-2 mb-2">
-                <span class="small fw-semibold">Copenhagen Studio</span>
-                <span class="font-monospace extra-small text-secondary">55.6842° N, 12.5932° E</span>
-              </div>
-              <div class="d-flex justify-content-between align-items-center border-bottom border-subtle-color pb-2 mb-2">
-                <span class="small fw-semibold">Berlin Atelier</span>
-                <span class="font-monospace extra-small text-secondary">52.5276° N, 13.3951° E</span>
-              </div>
-              <div class="d-flex justify-content-between align-items-center">
-                <span class="small fw-semibold">Stockholm Field Hub</span>
-                <span class="font-monospace extra-small text-secondary">59.3293° N, 18.0686° E</span>
-              </div>
-            </div>
-
-          </div>
-        </div>
-
+  <main>
+    <!-- ==================== ЗАГОЛОВОК СТРАНИЦЫ ==================== -->
+    <section class="page-banner-arch arch-grid-section">
+      <div class="arch-grid-lines" aria-hidden="true">
+        <span></span><span></span><span></span><span></span>
       </div>
-    </div>
-  </section>
+      <div class="section-bg-number" aria-hidden="true">04</div>
 
-  <!-- Scandinavian Shared Footer -->
-  <footer class="nordic-footer">
-    <div class="container">
-      <div class="row g-5">
-        
-        <!-- Studio Info -->
-        <div class="col-lg-4">
-          <div class="footer-brand mb-2">NORDIC &amp; CO.</div>
-          <div class="tracking-widest-nordic text-light mb-3">Architecture &amp; Interiors</div>
-          <p class="footer-lead mb-4">
-            A collaborative architectural studio founded on the tenets of Scandinavian humanism, sustainable mass timber, and natural illumination.
-          </p>
-          <div class="d-flex align-items-center gap-2 text-light small">
-            <span class="badge bg-white text-dark py-1 px-2 rounded-1 fw-bold">MAA</span>
-            <span class="badge bg-white text-dark py-1 px-2 rounded-1 fw-bold">BDA</span>
-            <span>Danish &amp; German Architectural Associations</span>
+      <div class="container">
+        <nav aria-label="breadcrumb" class="arch-breadcrumb mb-3">
+          <ol class="breadcrumb mb-0 small text-uppercase font-display" style="letter-spacing: 0.14em;">
+            <li class="breadcrumb-item"><a href="index.html" class="text-muted">Главная</a></li>
+            <li class="breadcrumb-item active text-gold" aria-current="page">Контакты</li>
+          </ol>
+        </nav>
+        <h1 class="display-4 mb-3">КОНТАКТЫ В БИШКЕКЕ</h1>
+        <p class="mb-0" style="max-width: 650px;">
+          Приглашаем в наш офис в БЦ «Ала-Тоо» на встречу с главным архитектором. Захватите план участка или технический паспорт — обсудим бюджет и сроки реализации.
+        </p>
+      </div>
+    </section>
+
+    <!-- ==================== КАРТОЧКИ КОНТАКТОВ ==================== -->
+    <section class="py-5 bg-arch-main arch-grid-section">
+      <div class="arch-grid-lines" aria-hidden="true">
+        <span></span><span></span><span></span><span></span>
+      </div>
+
+      <div class="container py-3">
+        <div class="row g-4 mb-5">
+          <div class="col-md-6 col-lg-3">
+            <div class="contact-info-card">
+              <i class="bi bi-geo-alt text-gold fs-3 d-block mb-3"></i>
+              <h2 class="h6 mb-2">Адрес офиса</h2>
+              <p class="small mb-0">г. Бишкек, пр. Чингиза Айтматова, 56, БЦ «Ала-Тоо», 4 этаж, офис 402</p>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-3">
+            <div class="contact-info-card">
+              <i class="bi bi-whatsapp text-gold fs-3 d-block mb-3"></i>
+              <h2 class="h6 mb-2">Телефон и мессенджеры</h2>
+              <p class="small mb-1">
+                <a href="https://wa.me/996555789012" target="_blank" rel="noopener noreferrer" class="text-white fw-semibold">+996 (555) 78-90-12</a>
+                <span class="d-block text-muted">Нажмите для перехода в WhatsApp</span>
+              </p>
+              <p class="small mb-0">Telegram: <a href="https://t.me/alatoo_arch_kg" target="_blank" rel="noopener noreferrer" class="text-gold">@alatoo_arch_kg</a></p>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-3">
+            <div class="contact-info-card">
+              <i class="bi bi-envelope text-gold fs-3 d-block mb-3"></i>
+              <h2 class="h6 mb-2">Электронная почта</h2>
+              <p class="small mb-1"><a href="mailto:info@alatoo-arch.kg" class="text-white fw-semibold">info@alatoo-arch.kg</a></p>
+              <p class="small mb-0">Для коммерческих предложений и тендеров</p>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-3">
+            <div class="contact-info-card">
+              <i class="bi bi-clock text-gold fs-3 d-block mb-3"></i>
+              <h2 class="h6 mb-2">Режим работы</h2>
+              <p class="small mb-1 text-white">Пн–Пт: 09:00 – 19:00</p>
+              <p class="small mb-0">Сб: по предварительной записи<br>Вс: выходной</p>
+            </div>
           </div>
         </div>
 
-        <!-- Studios Locations -->
-        <div class="col-sm-6 col-lg-3">
-          <div class="footer-heading">Copenhagen Studio</div>
-          <p class="text-light small mb-1">Bredgade 42, 1260 København K</p>
-          <p class="text-light small mb-1">Denmark</p>
-          <p class="text-light small mb-3"><a href="tel:+4533128840" class="text-light">+45 33 12 88 40</a></p>
+        <!-- Форма консультации + Темная карта Бишкека -->
+        <div class="row g-5 align-items-stretch">
+          <div class="col-lg-6">
+            <div class="p-4 p-md-5 bg-arch-dark border border-arch h-100">
+              <span class="arch-eyebrow mb-2">ЗАПИСЬ НА ВСТРЕЧУ</span>
+              <h2 class="h4 mb-3">ОСТАВИТЬ ЗАЯВКУ НА КОНСУЛЬТАЦИЮ</h2>
+              <p class="small mb-4">Заполните форму — мы свяжемся с вами в рабочее время для согласования даты визита в офис или выезда на объект.</p>
 
-          <div class="footer-heading mt-4">Berlin Atelier</div>
-          <p class="text-light small mb-1">Auguststraße 19, 10117 Berlin-Mitte</p>
-          <p class="text-light small mb-1">Germany</p>
-          <p class="text-light small mb-0"><a href="tel:+493028876410" class="text-light">+49 30 28 87 64 10</a></p>
+              <div id="contactFormWrap">
+                <form id="contactConsultForm" novalidate>
+                  <div class="mb-3">
+                    <label for="contactName" class="form-label small text-muted">Ваше имя *</label>
+                    <input type="text" class="form-control arch-input" id="contactName" placeholder="Например: Азамат" required>
+                    <div class="invalid-feedback small">Пожалуйста, введите ваше имя (минимум 2 символа).</div>
+                  </div>
+
+                  <div class="mb-3">
+                    <label for="contactPhone" class="form-label small text-muted">Номер телефона (Кыргызстан) *</label>
+                    <input type="tel" class="form-control arch-input" id="contactPhone" placeholder="+996 (555) 78-90-12" required>
+                    <div class="invalid-feedback small">Введите номер в формате Кыргызстана: +996 XXX XX-XX-XX.</div>
+                  </div>
+
+                  <div class="mb-3">
+                    <label for="contactObjType" class="form-label small text-muted">Тип объекта</label>
+                    <select class="form-select arch-select" id="contactObjType">
+                      <option value="Частный дом / Коттедж">Частный дом / Коттедж</option>
+                      <option value="Квартира / Пентхаус">Квартира / Пентхаус</option>
+                      <option value="Коммерческий объект / Отель">Коммерческий объект / Отель</option>
+                      <option value="Авторский надзор">Авторский надзор</option>
+                    </select>
+                  </div>
+
+                  <div class="mb-4">
+                    <label for="contactComment" class="form-label small text-muted">Комментарий</label>
+                    <textarea class="form-control arch-input" id="contactComment" rows="3" placeholder="Локация участка, ориентировочная площадь в м²..."></textarea>
+                  </div>
+
+                  <button type="submit" class="btn-arch w-100">
+                    Записаться на консультацию <i class="bi bi-arrow-right ms-1"></i>
+                  </button>
+                </form>
+              </div>
+
+              <div id="contactSuccessAlert" class="p-4 border border-gold bg-arch-card text-center d-none">
+                <i class="bi bi-check2-square text-gold fs-1 d-block mb-3"></i>
+                <h3 class="h5 mb-2">Заявка успешно отправлена</h3>
+                <p class="small mb-3">
+                  Номер вашего обращения: <strong class="text-gold" id="contactTicketNum">ARCH-2026-0000</strong><br>
+                  Наш ведущий архитектор перезвонит вам в течение 30 минут.
+                </p>
+                <button type="button" class="btn-arch-outline btn-arch-sm" id="btnResetContactForm">Отправить еще одну заявку</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6">
+            <div class="p-4 p-md-5 bg-arch-dark border border-arch h-100 d-flex flex-column justify-content-between">
+              <div>
+                <span class="arch-eyebrow mb-2">ЛОКАЦИЯ НА КАРТЕ</span>
+                <h2 class="h4 mb-3">ПР. ЧИНГИЗА АЙТМАТОВА, 56</h2>
+                <p class="small mb-4">Удобный заезд с проспекта Ч. Айтматова, гостевая парковка на территории БЦ «Ала-Тоо».</p>
+              </div>
+
+              <iframe
+                class="dark-map-frame"
+                title="Карта офиса ALA-TOO ARCH в Бишкеке"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                src="https://www.openstreetmap.org/export/embed.html?bbox=74.5750%2C42.8300%2C74.6020%2C42.8480&amp;layer=mapnik&amp;marker=42.8388%2C74.5877">
+              </iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="arch-footer">
+    <div class="container">
+      <div class="row g-4 pb-5 border-bottom border-arch">
+        <div class="col-lg-4">
+          <a class="brand-logo mb-3" href="index.html">
+            <span class="brand-square"></span>
+            <span>
+              <span class="brand-name">ALA-TOO ARCH</span>
+              <span class="brand-sub">Архитектура &amp; Интерьеры</span>
+            </span>
+          </a>
+          <p class="small mb-0">
+            Архитектурное бюро полного цикла в Бишкеке. Проектируем частные резиденции, коммерческую недвижимость и интерьеры по стандартам СНиП КР.
+          </p>
         </div>
 
-        <!-- Navigation Links -->
-        <div class="col-sm-6 col-lg-2">
-          <div class="footer-heading">Navigation</div>
-          <ul class="footer-links">
-            <li><a href="index.html">Home</a></li>
-            <li><a href="projects.html">Portfolio</a></li>
-            <li><a href="services.html">Services &amp; Calculator</a></li>
-            <li><a href="contact.html">Contact &amp; Offices</a></li>
-            <li><a href="projects.html">Archive</a></li>
+        <div class="col-6 col-lg-2">
+          <h4 class="h6 mb-3 text-gold">Разделы</h4>
+          <ul class="list-unstyled footer-links mb-0">
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="projects.html">Проекты</a></li>
+            <li><a href="services.html">Услуги и цены</a></li>
+            <li><a href="contact.html">Контакты</a></li>
           </ul>
         </div>
 
-        <!-- Newsletter & Accreditations -->
-        <div class="col-lg-3">
-          <div class="footer-heading">Seasonal Journal</div>
-          <p class="small text-light mb-3">
-            Receive our quarterly publication detailing new architectural completions, material research, and spatial theory.
-          </p>
-          <form class="d-flex gap-2" onsubmit="event.preventDefault(); alert('Thank you for subscribing to the Nordic & Co. Architectural Journal.'); this.reset();">
-            <input type="email" class="form-control form-control-sm rounded-0 border-0" placeholder="Your email address" required style="background: rgba(255,255,255,0.1); color: #fff;">
-            <button class="btn btn-sm btn-nordic-terracotta rounded-0" type="submit">Join</button>
-          </form>
+        <div class="col-6 col-lg-3">
+          <h4 class="h6 mb-3 text-gold">Офис в Бишкеке</h4>
+          <ul class="list-unstyled small text-muted mb-0 d-flex flex-column gap-2">
+            <li><i class="bi bi-geo-alt text-gold me-2"></i>пр. Чингиза Айтматова, 56, БЦ «Ала-Тоо», оф. 402</li>
+            <li><i class="bi bi-telephone text-gold me-2"></i><a href="tel:+996555789012">+996 (555) 78-90-12</a></li>
+            <li><i class="bi bi-envelope text-gold me-2"></i><a href="mailto:info@alatoo-arch.kg">info@alatoo-arch.kg</a></li>
+          </ul>
         </div>
 
+        <div class="col-lg-3">
+          <h4 class="h6 mb-3 text-gold">Мессенджеры и соцсети</h4>
+          <div class="d-flex gap-2 mb-3">
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-square-btn" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="https://wa.me/996555789012" target="_blank" rel="noopener noreferrer" class="social-square-btn" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+            <a href="https://t.me/alatoo_arch_kg" target="_blank" rel="noopener noreferrer" class="social-square-btn" aria-label="Telegram"><i class="bi bi-telegram"></i></a>
+          </div>
+          <p class="small mb-0">Пн–Пт: 09:00 – 19:00<br>Сб: по предварительной записи</p>
+        </div>
       </div>
 
-      <div class="footer-bottom d-flex flex-column flex-md-row justify-content-between align-items-center gap-3">
-        <div>
-          &copy; 2026 Nordic &amp; Co. Architecture ApS. All rights reserved.
-        </div>
-        <div class="d-flex align-items-center gap-4 text-light small">
-          <a href="#" class="text-light">Privacy Policy</a>
-          <a href="#" class="text-light">Terms of Commission</a>
-          <a href="#" class="text-light">Impressum</a>
-        </div>
+      <div class="pt-4 d-flex flex-column flex-md-row justify-content-between align-items-center gap-2 small text-muted">
+        <span>&copy; 2026 ALA-TOO ARCH. Бишкек, Кыргызстан.</span>
+        <span>Лицензия на архитектурное проектирование КР</span>
       </div>
     </div>
   </footer>
 
-  <!-- Scroll to Top Button -->
-  <button type="button" class="scroll-top-nordic" id="scrollTopNordic" aria-label="Scroll to top">
-    <i class="bi bi-arrow-up"></i>
-  </button>
+  <!-- ==================== ГЛОБАЛЬНОЕ МОДАЛЬНОЕ ОКНО ЗАЯВКИ ==================== -->
+  <div class="modal fade arch-modal" id="quickLeadModal" tabindex="-1" aria-labelledby="quickLeadModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header px-4 py-3">
+          <h5 class="modal-title h6 mb-0" id="quickLeadModalLabel">Обсудить проект с архитектором</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Закрыть"></button>
+        </div>
+        <div class="modal-body p-4">
+          <div id="modalLeadFormWrap">
+            <form id="quickLeadForm" novalidate>
+              <div class="mb-3">
+                <label for="modalLeadName" class="form-label small text-muted">Ваше имя *</label>
+                <input type="text" class="form-control arch-input" id="modalLeadName" placeholder="Например: Тимур" required>
+                <div class="invalid-feedback small">Укажите ваше имя (минимум 2 символа).</div>
+              </div>
+              <div class="mb-3">
+                <label for="modalLeadPhone" class="form-label small text-muted">Телефон (Кыргызстан) *</label>
+                <input type="tel" class="form-control arch-input" id="modalLeadPhone" placeholder="+996 (555) 00-00-00" required>
+                <div class="invalid-feedback small">Введите корректный номер в формате +996 XXX XX-XX-XX.</div>
+              </div>
+              <div class="mb-4">
+                <label for="modalLeadComment" class="form-label small text-muted">Кратко о задаче</label>
+                <textarea class="form-control arch-input" id="modalLeadComment" rows="3" placeholder="Участок, площадь, желаемые сроки..."></textarea>
+              </div>
+              <button type="submit" class="btn-arch w-100">Отправить заявку</button>
+            </form>
+          </div>
+          <div id="modalLeadSuccessWrap" class="text-center py-4 d-none">
+            <i class="bi bi-check2-square text-gold fs-1 d-block mb-3"></i>
+            <h5 class="h5 mb-2">Заявка принята</h5>
+            <p class="small mb-3">Номер обращения: <strong class="text-gold" id="modalLeadTicketNum">ARCH-2026-0000</strong><br>Главный архитектор свяжется с вами в течение 30 минут.</p>
+            <button type="button" class="btn-arch-outline btn-arch-sm" data-bs-dismiss="modal">Закрыть</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
 
-  <!-- Bootstrap 5.3.3 Bundle with Popper -->
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
-
-  <!-- Studio Custom JavaScript -->
-  <script src="script.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script type="module" src="js/data-service.js"></script>
+  <script src="js/script.js"></script>
 </body>
 </html>

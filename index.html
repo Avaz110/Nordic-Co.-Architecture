@@ -1,64 +1,72 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ru" data-bs-theme="dark">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Nordic & Co. Architecture | Scandinavian Architectural Studio & Interiors</title>
-  <meta name="description" content="Nordic & Co. Architecture is a contemporary Scandinavian studio based in Copenhagen and Berlin, specializing in bespoke residences, minimalist interiors, and humane commercial spaces.">
-  <meta name="theme-color" content="#FAF9F6">
+  <title>ALA-TOO ARCH — Архитектурное бюро и студия дизайна в Бишкеке</title>
+  <meta name="description" content="Премиальное архитектурное бюро ALA-TOO ARCH в Бишкеке. Сейсмостойкое проектирование частных резиденций, коммерческих зданий и интерьеров в Кыргызстане.">
+  <meta name="theme-color" content="#1F1F1F">
 
-  <!-- Google Fonts: Cormorant Garamond (Serif) & Plus Jakarta Sans (Sans) -->
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%231F1F1F'/><rect x='22' y='22' width='56' height='56' stroke='%23C5A47E' stroke-width='8' fill='none'/><rect x='42' y='42' width='16' height='16' fill='%23C5A47E'/></svg>">
+
+  <!-- Google Fonts: Oswald & Inter (Кириллица) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
 
   <!-- Bootstrap 5.3.3 CSS -->
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
-
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
   <!-- Bootstrap Icons 1.11.3 -->
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
 
   <!-- Custom Stylesheet -->
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-  <!-- Sticky Scandinavian Header -->
-  <header>
-    <nav class="navbar navbar-expand-lg sticky-top nordic-navbar" id="nordicNavbar">
+  <!-- ==================== HEADER ==================== -->
+  <header class="arch-header" id="archHeader">
+    <nav class="navbar navbar-expand-lg navbar-dark arch-navbar">
       <div class="container">
-        <!-- Studio Logo -->
-        <a class="navbar-brand d-flex flex-column" href="index.html">
-          <span class="brand-monogram">NORDIC &amp; CO.</span>
-          <span class="brand-subtext">Architecture &amp; Interiors</span>
+        <a class="navbar-brand brand-logo" href="index.html">
+          <span class="brand-square"></span>
+          <span>
+            <span class="brand-name">ALA-TOO ARCH</span>
+            <span class="brand-sub">Архитектура &amp; Интерьеры</span>
+          </span>
         </a>
 
-        <!-- Mobile Toggle Button -->
-        <button class="navbar-toggler border-0 shadow-none p-0" type="button" data-bs-toggle="collapse" data-bs-target="#nordicNavContent" aria-controls="nordicNavContent" aria-expanded="false" aria-label="Toggle navigation">
-          <i class="bi bi-list fs-1 text-dark"></i>
+        <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#archNavbarMenu" aria-controls="archNavbarMenu" aria-expanded="false" aria-label="Открыть меню">
+          <i class="bi bi-list fs-2 text-gold"></i>
         </button>
 
-        <!-- Navigation Links & Action Button -->
-        <div class="collapse navbar-collapse" id="nordicNavContent">
-          <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-lg-3">
+        <div class="collapse navbar-collapse" id="archNavbarMenu">
+          <ul class="navbar-nav mx-auto mb-3 mb-lg-0 gap-lg-2">
             <li class="nav-item">
-              <a class="nav-link active" href="index.html">Home</a>
+              <a class="nav-link active" aria-current="page" href="index.html">Главная</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link" href="projects.html">Portfolio</a>
+              <a class="nav-link" href="projects.html">Проекты</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link" href="services.html">Services &amp; Calculator</a>
+              <a class="nav-link" href="services.html">Услуги и цены</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link" href="contact.html">Contact</a>
+              <a class="nav-link" href="contact.html">Контакты</a>
             </li>
           </ul>
 
-          <div class="d-flex align-items-center gap-3">
-            <a href="contact.html" class="btn btn-nordic-dark d-none d-sm-inline-flex">
-              <span>Book Consultation</span>
-              <i class="bi bi-arrow-right"></i>
+          <div class="d-flex flex-column flex-lg-row align-items-lg-center gap-2 gap-xl-3">
+            <a href="tel:+996555789012" class="header-phone-link me-lg-1">
+              <i class="bi bi-telephone text-gold me-2"></i>+996 (555) 78-90-12
+            </a>
+            <button type="button" class="btn-arch-outline btn-arch-sm" data-bs-toggle="modal" data-bs-target="#quickLeadModal">
+              Обсудить проект
+            </button>
+            <a href="cabinet.html" class="btn-arch-outline btn-arch-sm" id="headerCabinetBtn">
+              <i class="bi bi-person text-gold"></i>
+              <span class="cabinet-btn-label">Личный кабинет</span>
             </a>
           </div>
         </div>
@@ -66,343 +74,363 @@
     </nav>
   </header>
 
-  <!-- Fullscreen Minimalist Hero Section -->
-  <section class="hero-home" id="hero">
-    <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1800&q=80" alt="Nordic Architecture Pavilion" class="hero-home-bg">
-    <div class="hero-home-overlay"></div>
-    <div class="container py-5">
-      <div class="row">
-        <div class="col-lg-10 col-xl-9">
-          
-          <div class="tracking-widest-nordic text-terracotta mb-3 d-flex align-items-center gap-2">
-            <span class="d-inline-block bg-terracotta" style="width: 28px; height: 1px;"></span>
-            <span>Copenhagen &bull; Berlin &bull; Stockholm</span>
+  <main>
+    <!-- ==================== HERO-СЕКЦИЯ ==================== -->
+    <section class="hero-arch">
+      <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1800&q=80" alt="Современная архитектура ALA-TOO ARCH" class="hero-bg-image" id="heroBgImg">
+      <div class="hero-bg-overlay"></div>
+
+      <!-- Узкая вертикальная панель Go.Arch слева -->
+      <aside class="hero-left-rail" aria-label="Навигация и соцсети">
+        <div class="hero-slide-counter">
+          <span id="heroSlideNum">01</span> <span class="total-num">/ 03</span>
+        </div>
+        <div class="hero-rail-divider"></div>
+        <div class="hero-vertical-socials">
+          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a>
+          <a href="https://wa.me/996555789012" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+          <a href="https://t.me/alatoo_arch_kg" target="_blank" rel="noopener noreferrer">Telegram</a>
+        </div>
+      </aside>
+
+      <div class="container hero-content-wrap py-5">
+        <div class="row">
+          <div class="col-xl-10">
+            <span class="arch-eyebrow mb-3" id="heroEyebrow">АРХИТЕКТУРНОЕ БЮРО В БИШКЕКЕ</span>
+            <h1 class="hero-main-title mb-4" id="heroTitle">
+              Современная архитектура в гармонии с горами Тянь-Шаня
+            </h1>
+            <p class="hero-main-desc mb-4" id="heroDesc">
+              Проектируем сейсмостойкие частные резиденции и знаковые общественные пространства в Кыргызстане, объединяя натуральный травертин, дерево и архитектурный бетон.
+            </p>
+
+            <div class="d-flex flex-wrap gap-3">
+              <a href="projects.html" class="btn-arch">
+                <span>Смотреть проекты</span>
+                <i class="bi bi-arrow-right"></i>
+              </a>
+              <a href="services.html#calculator" class="btn-arch-outline">
+                <span>Рассчитать стоимость</span>
+                <i class="bi bi-calculator"></i>
+              </a>
+            </div>
+
+            <!-- Интерактивный переключатель 3 концептов -->
+            <div class="hero-concept-switcher" role="tablist" aria-label="Концепции бюро">
+              <button type="button" class="concept-tab-btn active" role="tab">
+                <span class="concept-idx">01</span>
+                <span>Архитектура Тянь-Шаня</span>
+              </button>
+              <button type="button" class="concept-tab-btn" role="tab">
+                <span class="concept-idx">02</span>
+                <span>Резиденции Орто-Сай</span>
+              </button>
+              <button type="button" class="concept-tab-btn" role="tab">
+                <span class="concept-idx">03</span>
+                <span>Бутик-отели &amp; Бизнес</span>
+              </button>
+            </div>
           </div>
-
-          <h1 class="hero-title-main mb-4">
-            Simplicity is the Ultimate Form of Architecture.
-          </h1>
-
-          <p class="hero-lead mb-5">
-            Nordic &amp; Co. conceives timeless residential sanctuaries, progressive commercial workplaces, and bespoke minimalist interiors informed by natural illumination, tactile materiality, and quiet permanence.
-          </p>
-
-          <div class="d-flex flex-column flex-sm-row gap-3">
-            <a href="projects.html" class="btn btn-nordic-dark">
-              <span>Explore Selected Works</span>
-              <i class="bi bi-arrow-up-right"></i>
-            </a>
-            <a href="services.html" class="btn btn-nordic-outline">
-              <span>Calculate Project Fee</span>
-            </a>
-          </div>
-
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Metrics / Stats Section -->
-  <section class="stats-banner py-2">
+    <!-- ==================== СЕКЦИЯ 01: О БЮРО ==================== -->
+    <section class="py-5 bg-arch-main arch-grid-section border-top border-arch" id="about">
+      <div class="arch-grid-lines" aria-hidden="true">
+        <span></span><span></span><span></span><span></span>
+      </div>
+      <div class="section-bg-number" aria-hidden="true">01</div>
+
+      <div class="container py-5">
+        <div class="row g-5 align-items-center mb-5">
+          <div class="col-lg-6">
+            <span class="arch-eyebrow mb-2">01 / О НАС</span>
+            <h2 class="display-5 mb-4">ФИЛОСОФИЯ СТРОГОЙ ФОРМЫ И СЕЙСМОСТОЙКОСТИ</h2>
+            <p class="mb-4">
+              Бюро <strong class="text-white">ALA-TOO ARCH</strong> создает архитектуру, в которой европейский конструктивизм встречается с природным характером Кыргызстана. Мы работаем с местным сары-ташем (травертином), архитектурным бетоном, термодревесиной и панорамным остеклением.
+            </p>
+            <p class="mb-4">
+              Каждый проект разрабатывается с учетом 9-балльной сейсмической активности региона, ветровых нагрузок Чуйской долины и инсоляции горных склонов, обеспечивая долговечность и комфорт на десятилетия.
+            </p>
+            <a href="services.html" class="btn-arch-outline btn-arch-sm">
+              Узнать об этапах работы <i class="bi bi-arrow-right ms-1"></i>
+            </a>
+          </div>
+
+          <div class="col-lg-5 offset-lg-1">
+            <div class="about-photo-frame">
+              <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1000&q=80" alt="Архитектурное проектирование ALA-TOO ARCH">
+            </div>
+          </div>
+        </div>
+
+        <!-- Статистика бюро с анимацией -->
+        <div class="row g-4 pt-3">
+          <div class="col-12 col-sm-6 col-lg-3">
+            <div class="stat-metric-box">
+              <div class="stat-metric-number" data-target="11" data-suffix=" лет">0</div>
+              <div class="stat-metric-label">на рынке Кыргызстана</div>
+            </div>
+          </div>
+          <div class="col-12 col-sm-6 col-lg-3">
+            <div class="stat-metric-box">
+              <div class="stat-metric-number" data-target="94" data-suffix="">0</div>
+              <div class="stat-metric-label">реализованных объекта</div>
+            </div>
+          </div>
+          <div class="col-12 col-sm-6 col-lg-3">
+            <div class="stat-metric-box">
+              <div class="stat-metric-number" data-target="18500" data-suffix=" м²">0</div>
+              <div class="stat-metric-label">спроектировано за год</div>
+            </div>
+          </div>
+          <div class="col-12 col-sm-6 col-lg-3">
+            <div class="stat-metric-box">
+              <div class="stat-metric-number" data-target="100" data-suffix="%">0</div>
+              <div class="stat-metric-label">соблюдение СНиП КР</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== СЕКЦИЯ 02: ИЗБРАННЫЕ ПРОЕКТЫ ==================== -->
+    <section class="py-5 bg-arch-dark arch-grid-section border-top border-arch">
+      <div class="arch-grid-lines" aria-hidden="true">
+        <span></span><span></span><span></span><span></span>
+      </div>
+      <div class="section-bg-number left" aria-hidden="true">02</div>
+
+      <div class="container py-5">
+        <div class="row align-items-end justify-content-between mb-5 g-3">
+          <div class="col-lg-7">
+            <span class="arch-eyebrow mb-2">02 / ПРОЕКТЫ</span>
+            <h2 class="display-5 mb-0">ИЗБРАННЫЕ ОБЪЕКТЫ БЮРО</h2>
+          </div>
+          <div class="col-lg-5 text-lg-end">
+            <a href="projects.html" class="btn-arch-outline btn-arch-sm">
+              Все проекты бюро <i class="bi bi-grid ms-1"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-lg-4">
+            <a href="projects.html" class="project-card">
+              <div>
+                <div class="project-thumb-wrap">
+                  <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80" alt="Вилла Орто-Сай Хиллс">
+                  <span class="project-category-badge">Частные дома</span>
+                </div>
+                <div class="project-card-body">
+                  <div class="project-meta-row mb-2">г. Бишкек, с. Орто-Сай &bull; 420 м²</div>
+                  <h3 class="h5 mb-2">Вилла «Орто-Сай Хиллс»</h3>
+                  <p class="small mb-0">Консольная резиденция из сары-таша и архитектурного бетона с панорамным видом на хребет.</p>
+                </div>
+              </div>
+              <div class="px-4 pb-4 pt-2 border-top border-arch mx-3 d-flex justify-content-between">
+                <span class="small text-gold font-display">2025</span>
+                <span class="small text-white font-display">Открыть каталог <i class="bi bi-arrow-right text-gold ms-1"></i></span>
+              </div>
+            </a>
+          </div>
+
+          <div class="col-lg-4">
+            <a href="projects.html" class="project-card">
+              <div>
+                <div class="project-thumb-wrap">
+                  <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=900&q=80" alt="Бутик-отель Иссык-Куль Резорт">
+                  <span class="project-category-badge">Коммерция</span>
+                </div>
+                <div class="project-card-body">
+                  <div class="project-meta-row mb-2">с. Чок-Тал, Иссык-Куль &bull; 1 850 м²</div>
+                  <h3 class="h5 mb-2">Бутик-отель «Иссык-Куль Резорт»</h3>
+                  <p class="small mb-0">Круглогодичный курортный комплекс на 24 номера с приватной SPA-зоной и видовым рестораном.</p>
+                </div>
+              </div>
+              <div class="px-4 pb-4 pt-2 border-top border-arch mx-3 d-flex justify-content-between">
+                <span class="small text-gold font-display">2026</span>
+                <span class="small text-white font-display">Открыть каталог <i class="bi bi-arrow-right text-gold ms-1"></i></span>
+              </div>
+            </a>
+          </div>
+
+          <div class="col-lg-4">
+            <a href="projects.html" class="project-card">
+              <div>
+                <div class="project-thumb-wrap">
+                  <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=80" alt="Пентхаус Ала-Тоо Премиум">
+                  <span class="project-category-badge">Интерьеры</span>
+                </div>
+                <div class="project-card-body">
+                  <div class="project-meta-row mb-2">г. Бишкек, Южная магистраль &bull; 210 м²</div>
+                  <h3 class="h5 mb-2">Пентхаус в ЖК «Ала-Тоо Премиум»</h3>
+                  <p class="small mb-0">Двухуровневый интерьер со вторым светом, шпоном американского ореха и латунными акцентами.</p>
+                </div>
+              </div>
+              <div class="px-4 pb-4 pt-2 border-top border-arch mx-3 d-flex justify-content-between">
+                <span class="small text-gold font-display">2025</span>
+                <span class="small text-white font-display">Открыть каталог <i class="bi bi-arrow-right text-gold ms-1"></i></span>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== СЕКЦИЯ 03: КОМПЕТЕНЦИИ ==================== -->
+    <section class="py-5 bg-arch-main arch-grid-section border-top border-arch">
+      <div class="arch-grid-lines" aria-hidden="true">
+        <span></span><span></span><span></span><span></span>
+      </div>
+      <div class="section-bg-number" aria-hidden="true">03</div>
+
+      <div class="container py-5">
+        <div class="row mb-5">
+          <div class="col-lg-8">
+            <span class="arch-eyebrow mb-2">03 / КОМПЕТЕНЦИИ</span>
+            <h2 class="display-5 mb-3">НАПРАВЛЕНИЯ РАБОТЫ БЮРО</h2>
+            <p class="mb-0">Полный цикл проектирования: от эскизной идеи и посадки на участок до финальной комплектации интерьера.</p>
+          </div>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-lg-4">
+            <div class="competency-card">
+              <i class="bi bi-compass competency-icon"></i>
+              <h3 class="h5 mb-3">Архитектурное проектирование</h3>
+              <p class="small mb-4">
+                Разработка эскизных и рабочих проектов (АР + КР) для частных домов, бизнес-центров и отелей с расчетом сейсмостойкости до 9 баллов и полным пакетом для госэкспертизы.
+              </p>
+              <a href="services.html" class="small text-gold font-display">Подробнее о пакетах <i class="bi bi-arrow-right ms-1"></i></a>
+            </div>
+          </div>
+
+          <div class="col-lg-4">
+            <div class="competency-card">
+              <i class="bi bi-layers competency-icon"></i>
+              <h3 class="h5 mb-3">Дизайн интерьеров</h3>
+              <p class="small mb-4">
+                Проектирование эргономичных жилых и коммерческих пространств: планировочные решения, фотореалистичная 3D-визуализация, чертежи электрики, сантехники и развертки стен.
+              </p>
+              <a href="services.html" class="small text-gold font-display">Рассчитать стоимость <i class="bi bi-arrow-right ms-1"></i></a>
+            </div>
+          </div>
+
+          <div class="col-lg-4">
+            <div class="competency-card">
+              <i class="bi bi-rulers competency-icon"></i>
+              <h3 class="h5 mb-3">Авторский надзор и комплектация</h3>
+              <p class="small mb-4">
+                Регулярные выезды архитектора на стройплощадку в Бишкеке, контроль качества узлов, подбор отделочных материалов, мебели и освещения под утвержденный бюджет.
+              </p>
+              <a href="contact.html" class="small text-gold font-display">Заказать консультацию <i class="bi bi-arrow-right ms-1"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="arch-footer">
     <div class="container">
-      <div class="row g-0 text-center text-md-start">
-        
-        <div class="col-6 col-md-3">
-          <div class="stat-item border-end border-subtle-color">
-            <div class="stat-number">12<span>+</span></div>
-            <div class="stat-label">Years Experience</div>
-            <p class="small text-muted mb-0 mt-1 d-none d-lg-block">Practicing architectural humanism since 2014</p>
-          </div>
-        </div>
-
-        <div class="col-6 col-md-3">
-          <div class="stat-item border-end border-subtle-color">
-            <div class="stat-number">85<span>+</span></div>
-            <div class="stat-label">Completed Projects</div>
-            <p class="small text-muted mb-0 mt-1 d-none d-lg-block">Across Scandinavia, Germany, and Switzerland</p>
-          </div>
-        </div>
-
-        <div class="col-6 col-md-3">
-          <div class="stat-item border-end border-subtle-color">
-            <div class="stat-number">04<span></span></div>
-            <div class="stat-label">International Awards</div>
-            <p class="small text-muted mb-0 mt-1 d-none d-lg-block">Mies Crown Hall Finalist &amp; Dezeen Honors</p>
-          </div>
-        </div>
-
-        <div class="col-6 col-md-3">
-          <div class="stat-item">
-            <div class="stat-number">100<span>%</span></div>
-            <div class="stat-label">Certified Sourcing</div>
-            <p class="small text-muted mb-0 mt-1 d-none d-lg-block">FSC timber and low-carbon mineral substrates</p>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- Studio Philosophy Section -->
-  <section class="py-5 my-md-4">
-    <div class="container py-4">
-      <div class="row g-5 align-items-center">
-        <!-- Editorial Image Frame -->
-        <div class="col-lg-5">
-          <div class="philosophy-image-frame pe-lg-4">
-            <img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1000&q=80" alt="Nordic Studio Space" class="philosophy-img shadow-sm">
-          </div>
-        </div>
-
-        <!-- Narrative Content -->
-        <div class="col-lg-7">
-          <div class="tracking-widest-nordic text-terracotta mb-2">Our Spatial Philosophy</div>
-          <h2 class="display-5 font-serif mb-4">
-            We believe a building should age with dignity, shaped by the light of the seasons.
-          </h2>
-          <p class="lead text-secondary mb-4">
-            In an era of fleeting trends and synthetic excess, our architecture is dedicated to reductive purity. We strip away superfluous ornament to celebrate the organic rhythm of raw timber, Gotland limestone, and continuous Nordic daylight.
-          </p>
-
-          <!-- 3 Pillars -->
-          <div class="pillar-card">
-            <div class="d-flex align-items-baseline gap-3">
-              <span class="pillar-number">01</span>
-              <div>
-                <h5 class="font-serif fw-bold mb-1 text-dark">Light as a Structural Material</h5>
-                <p class="small text-muted mb-0">Every aperture and axis is drawn to capture changing circadian daylight, turning sunbeams into spatial dividers.</p>
-              </div>
-            </div>
-          </div>
-
-          <div class="pillar-card">
-            <div class="d-flex align-items-baseline gap-3">
-              <span class="pillar-number">02</span>
-              <div>
-                <h5 class="font-serif fw-bold mb-1 text-dark">Honest Materiality &amp; Tactile Warmth</h5>
-                <p class="small text-muted mb-0">Smoked Danish oak, hand-troweled lime plasters, cast terrazzo, and patinated bronze that gain beauty through touch and time.</p>
-              </div>
-            </div>
-          </div>
-
-          <div class="pillar-card">
-            <div class="d-flex align-items-baseline gap-3">
-              <span class="pillar-number">03</span>
-              <div>
-                <h5 class="font-serif fw-bold mb-1 text-dark">Environmental Permanence</h5>
-                <p class="small text-muted mb-0">Low-embodied-carbon construction utilizing cross-laminated mass timber, passive heating geometries, and cradle-to-cradle detailing.</p>
-              </div>
-            </div>
-          </div>
-
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Featured Projects Gallery Preview -->
-  <section class="py-5 bg-stone-soft border-top border-bottom border-subtle-color">
-    <div class="container py-4">
-      <div class="d-flex flex-column flex-md-row align-items-md-end justify-content-between mb-5">
-        <div>
-          <div class="tracking-widest-nordic text-terracotta mb-2">Curated Works</div>
-          <h2 class="display-5 font-serif mb-0">Featured Architectural Works</h2>
-        </div>
-        <div class="mt-3 mt-md-0">
-          <a href="projects.html" class="btn btn-nordic-outline">
-            <span>View All Works (08)</span>
-            <i class="bi bi-arrow-right"></i>
-          </a>
-        </div>
-      </div>
-
-      <!-- 3 Featured Projects -->
-      <div class="row g-4">
-        
-        <!-- Project 1 -->
-        <div class="col-md-4">
-          <div class="project-card">
-            <div class="project-thumb-wrapper">
-              <span class="project-category-tag">Residential</span>
-              <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80" alt="Villa Fjordlyst" class="project-thumb">
-            </div>
-            <div class="project-body">
-              <div>
-                <div class="project-meta-strip">Aarhus Coast, Denmark &bull; 380 m²</div>
-                <h3 class="project-title">Villa Fjordlyst</h3>
-                <p class="small text-secondary mb-3">Stepped mass timber pavilions overlooking the Kattegat Sea with bespoke smoked oak interiors.</p>
-              </div>
-              <a href="projects.html" class="text-terracotta fw-semibold small text-uppercase tracking-wider text-decoration-none">
-                Inspect Project <i class="bi bi-arrow-right ms-1"></i>
-              </a>
-            </div>
-          </div>
-        </div>
-
-        <!-- Project 2 -->
-        <div class="col-md-4">
-          <div class="project-card">
-            <div class="project-thumb-wrapper">
-              <span class="project-category-tag">Commercial</span>
-              <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=800&q=80" alt="Koppen Atelier & Gallery" class="project-thumb">
-            </div>
-            <div class="project-body">
-              <div>
-                <div class="project-meta-strip">Berlin-Mitte, Germany &bull; 540 m²</div>
-                <h3 class="project-title">Koppen Atelier &amp; Gallery</h3>
-                <p class="small text-secondary mb-3">Adaptive reuse of a heritage brick warehouse into a light-filled architectural workshop.</p>
-              </div>
-              <a href="projects.html" class="text-terracotta fw-semibold small text-uppercase tracking-wider text-decoration-none">
-                Inspect Project <i class="bi bi-arrow-right ms-1"></i>
-              </a>
-            </div>
-          </div>
-        </div>
-
-        <!-- Project 3 -->
-        <div class="col-md-4">
-          <div class="project-card">
-            <div class="project-thumb-wrapper">
-              <span class="project-category-tag">Minimalist Interior</span>
-              <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=800&q=80" alt="Østerbro Penthouse" class="project-thumb">
-            </div>
-            <div class="project-body">
-              <div>
-                <div class="project-meta-strip">Copenhagen, Denmark &bull; 220 m²</div>
-                <h3 class="project-title">Østerbro Penthouse</h3>
-                <p class="small text-secondary mb-3">Monolithic Gotland limestone blocks and raw Belgian linen define this heritage conversion.</p>
-              </div>
-              <a href="projects.html" class="text-terracotta fw-semibold small text-uppercase tracking-wider text-decoration-none">
-                Inspect Project <i class="bi bi-arrow-right ms-1"></i>
-              </a>
-            </div>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- Editorial Quote & Press -->
-  <section class="py-5 my-md-4 text-center">
-    <div class="container py-4">
-      <div class="row justify-content-center">
-        <div class="col-lg-8">
-          <div class="mb-3 text-terracotta fs-3"><i class="bi bi-quote"></i></div>
-          <blockquote class="display-6 font-serif fst-italic text-dark mb-4">
-            &ldquo;Nordic &amp; Co. brings a quiet architectural serenity. They transform natural terrain into a living poem of timber, mineral stone, and changing sky.&rdquo;
-          </blockquote>
-          <div class="tracking-widest-nordic text-muted">Architectural Digest Scandinavia &bull; 2025 Retrospective</div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Bottom CTA Section -->
-  <section class="py-5 bg-stone-soft border-top border-subtle-color">
-    <div class="container py-4 text-center">
-      <div class="row justify-content-center">
-        <div class="col-lg-8">
-          <div class="tracking-widest-nordic text-terracotta mb-2">Commissions &amp; Inquiries</div>
-          <h2 class="display-5 font-serif mb-3">Begin Your Architectural Dialogue</h2>
-          <p class="lead text-secondary mb-4 mx-auto" style="max-width: 620px;">
-            Whether you are planning a coastal private residence or seeking to reposition a commercial landmark, we welcome private consultations at our Copenhagen or Berlin studios.
-          </p>
-          <div class="d-flex flex-column flex-sm-row justify-content-center gap-3">
-            <a href="contact.html" class="btn btn-nordic-dark">
-              <span>Schedule Initial Meeting</span>
-              <i class="bi bi-calendar3 ms-1"></i>
-            </a>
-            <a href="services.html" class="btn btn-nordic-outline">
-              <span>Estimate Project Budget</span>
-              <i class="bi bi-calculator ms-1"></i>
-            </a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Scandinavian Shared Footer -->
-  <footer class="nordic-footer">
-    <div class="container">
-      <div class="row g-5">
-        
-        <!-- Studio Info -->
+      <div class="row g-4 pb-5 border-bottom border-arch">
         <div class="col-lg-4">
-          <div class="footer-brand mb-2">NORDIC &amp; CO.</div>
-          <div class="tracking-widest-nordic text-light mb-3">Architecture &amp; Interiors</div>
-          <p class="footer-lead mb-4">
-            A collaborative architectural studio founded on the tenets of Scandinavian humanism, sustainable mass timber, and natural illumination.
+          <a class="brand-logo mb-3" href="index.html">
+            <span class="brand-square"></span>
+            <span>
+              <span class="brand-name">ALA-TOO ARCH</span>
+              <span class="brand-sub">Архитектура &amp; Интерьеры</span>
+            </span>
+          </a>
+          <p class="small mb-0">
+            Архитектурное бюро полного цикла в Бишкеке. Проектируем частные резиденции, коммерческую недвижимость и интерьеры по стандартам СНиП КР.
           </p>
-          <div class="d-flex align-items-center gap-2 text-light small">
-            <span class="badge bg-white text-dark py-1 px-2 rounded-1 fw-bold">MAA</span>
-            <span class="badge bg-white text-dark py-1 px-2 rounded-1 fw-bold">BDA</span>
-            <span>Danish &amp; German Architectural Associations</span>
-          </div>
         </div>
 
-        <!-- Studios Locations -->
-        <div class="col-sm-6 col-lg-3">
-          <div class="footer-heading">Copenhagen Studio</div>
-          <p class="text-light small mb-1">Bredgade 42, 1260 København K</p>
-          <p class="text-light small mb-1">Denmark</p>
-          <p class="text-light small mb-3"><a href="tel:+4533128840" class="text-light">+45 33 12 88 40</a></p>
-
-          <div class="footer-heading mt-4">Berlin Atelier</div>
-          <p class="text-light small mb-1">Auguststraße 19, 10117 Berlin-Mitte</p>
-          <p class="text-light small mb-1">Germany</p>
-          <p class="text-light small mb-0"><a href="tel:+493028876410" class="text-light">+49 30 28 87 64 10</a></p>
-        </div>
-
-        <!-- Navigation Links -->
-        <div class="col-sm-6 col-lg-2">
-          <div class="footer-heading">Navigation</div>
-          <ul class="footer-links">
-            <li><a href="index.html">Home</a></li>
-            <li><a href="projects.html">Portfolio</a></li>
-            <li><a href="services.html">Services &amp; Calculator</a></li>
-            <li><a href="contact.html">Contact &amp; Offices</a></li>
-            <li><a href="projects.html">Archive</a></li>
+        <div class="col-6 col-lg-2">
+          <h4 class="h6 mb-3 text-gold">Разделы</h4>
+          <ul class="list-unstyled footer-links mb-0">
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="projects.html">Проекты</a></li>
+            <li><a href="services.html">Услуги и цены</a></li>
+            <li><a href="contact.html">Контакты</a></li>
           </ul>
         </div>
 
-        <!-- Newsletter & Accreditations -->
-        <div class="col-lg-3">
-          <div class="footer-heading">Seasonal Journal</div>
-          <p class="small text-light mb-3">
-            Receive our quarterly publication detailing new architectural completions, material research, and spatial theory.
-          </p>
-          <form class="d-flex gap-2" onsubmit="event.preventDefault(); alert('Thank you for subscribing to the Nordic & Co. Architectural Journal.'); this.reset();">
-            <input type="email" class="form-control form-control-sm rounded-0 border-0" placeholder="Your email address" required style="background: rgba(255,255,255,0.1); color: #fff;">
-            <button class="btn btn-sm btn-nordic-terracotta rounded-0" type="submit">Join</button>
-          </form>
+        <div class="col-6 col-lg-3">
+          <h4 class="h6 mb-3 text-gold">Офис в Бишкеке</h4>
+          <ul class="list-unstyled small text-muted mb-0 d-flex flex-column gap-2">
+            <li><i class="bi bi-geo-alt text-gold me-2"></i>пр. Чингиза Айтматова, 56, БЦ «Ала-Тоо», оф. 402</li>
+            <li><i class="bi bi-telephone text-gold me-2"></i><a href="tel:+996555789012">+996 (555) 78-90-12</a></li>
+            <li><i class="bi bi-envelope text-gold me-2"></i><a href="mailto:info@alatoo-arch.kg">info@alatoo-arch.kg</a></li>
+          </ul>
         </div>
 
+        <div class="col-lg-3">
+          <h4 class="h6 mb-3 text-gold">Мессенджеры и соцсети</h4>
+          <div class="d-flex gap-2 mb-3">
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-square-btn" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="https://wa.me/996555789012" target="_blank" rel="noopener noreferrer" class="social-square-btn" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+            <a href="https://t.me/alatoo_arch_kg" target="_blank" rel="noopener noreferrer" class="social-square-btn" aria-label="Telegram"><i class="bi bi-telegram"></i></a>
+          </div>
+          <p class="small mb-0">Пн–Пт: 09:00 – 19:00<br>Сб: по предварительной записи</p>
+        </div>
       </div>
 
-      <div class="footer-bottom d-flex flex-column flex-md-row justify-content-between align-items-center gap-3">
-        <div>
-          &copy; 2026 Nordic &amp; Co. Architecture ApS. All rights reserved.
-        </div>
-        <div class="d-flex align-items-center gap-4 text-light small">
-          <a href="#" class="text-light">Privacy Policy</a>
-          <a href="#" class="text-light">Terms of Commission</a>
-          <a href="#" class="text-light">Impressum</a>
-        </div>
+      <div class="pt-4 d-flex flex-column flex-md-row justify-content-between align-items-center gap-2 small text-muted">
+        <span>&copy; 2026 ALA-TOO ARCH. Бишкек, Кыргызстан.</span>
+        <span>Лицензия на архитектурное проектирование КР</span>
       </div>
     </div>
   </footer>
 
-  <!-- Scroll to Top Button -->
-  <button type="button" class="scroll-top-nordic" id="scrollTopNordic" aria-label="Scroll to top">
-    <i class="bi bi-arrow-up"></i>
-  </button>
+  <!-- ==================== ГЛОБАЛЬНОЕ МОДАЛЬНОЕ ОКНО ЗАЯВКИ ==================== -->
+  <div class="modal fade arch-modal" id="quickLeadModal" tabindex="-1" aria-labelledby="quickLeadModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header px-4 py-3">
+          <h5 class="modal-title h6 mb-0" id="quickLeadModalLabel">Обсудить проект с архитектором</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Закрыть"></button>
+        </div>
+        <div class="modal-body p-4">
+          <div id="modalLeadFormWrap">
+            <form id="quickLeadForm" novalidate>
+              <div class="mb-3">
+                <label for="modalLeadName" class="form-label small text-muted">Ваше имя *</label>
+                <input type="text" class="form-control arch-input" id="modalLeadName" placeholder="Например: Тимур" required>
+                <div class="invalid-feedback small">Укажите ваше имя (минимум 2 символа).</div>
+              </div>
+              <div class="mb-3">
+                <label for="modalLeadPhone" class="form-label small text-muted">Телефон (Кыргызстан) *</label>
+                <input type="tel" class="form-control arch-input" id="modalLeadPhone" placeholder="+996 (555) 00-00-00" required>
+                <div class="invalid-feedback small">Введите корректный номер в формате +996 XXX XX-XX-XX.</div>
+              </div>
+              <div class="mb-4">
+                <label for="modalLeadComment" class="form-label small text-muted">Кратко о задаче</label>
+                <textarea class="form-control arch-input" id="modalLeadComment" rows="3" placeholder="Участок, площадь, желаемые сроки..."></textarea>
+              </div>
+              <button type="submit" class="btn-arch w-100">Отправить заявку</button>
+            </form>
+          </div>
+          <div id="modalLeadSuccessWrap" class="text-center py-4 d-none">
+            <i class="bi bi-check2-square text-gold fs-1 d-block mb-3"></i>
+            <h5 class="h5 mb-2">Заявка принята</h5>
+            <p class="small mb-3">Номер обращения: <strong class="text-gold" id="modalLeadTicketNum">ARCH-2026-0000</strong><br>Главный архитектор свяжется с вами в течение 30 минут.</p>
+            <button type="button" class="btn-arch-outline btn-arch-sm" data-bs-dismiss="modal">Закрыть</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
 
-  <!-- Bootstrap 5.3.3 Bundle with Popper -->
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
-
-  <!-- Studio Custom JavaScript -->
-  <script src="script.js"></script>
+  <!-- Bootstrap 5.3.3 Bundle JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Firebase & Data Layer -->
+  <script type="module" src="js/data-service.js"></script>
+  <!-- Custom JS -->
+  <script src="js/script.js"></script>
 </body>
 </html>

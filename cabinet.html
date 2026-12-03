@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="ru" data-bs-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Личный кабинет и 3D-мониторинг | ALA-TOO ARCH — Бишкек</title>
+  <meta name="description" content="Личный кабинет клиента ALA-TOO ARCH: отслеживание стадий проектирования и строительства в интерактивном 3D, сметы и согласование этапов.">
+  <meta name="theme-color" content="#1F1F1F">
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%231F1F1F'/><rect x='22' y='22' width='56' height='56' stroke='%23C5A47E' stroke-width='8' fill='none'/><rect x='42' y='42' width='16' height='16' fill='%23C5A47E'/></svg>">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ==================== HEADER ==================== -->
+  <header class="arch-header" id="archHeader">
+    <nav class="navbar navbar-expand-lg navbar-dark arch-navbar">
+      <div class="container">
+        <a class="navbar-brand brand-logo" href="index.html">
+          <span class="brand-square"></span>
+          <span>
+            <span class="brand-name">ALA-TOO ARCH</span>
+            <span class="brand-sub">Архитектура &amp; Интерьеры</span>
+          </span>
+        </a>
+
+        <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#archNavbarMenu" aria-controls="archNavbarMenu" aria-expanded="false" aria-label="Открыть меню">
+          <i class="bi bi-list fs-2 text-gold"></i>
+        </button>
+
+        <div class="collapse navbar-collapse" id="archNavbarMenu">
+          <ul class="navbar-nav mx-auto mb-3 mb-lg-0 gap-lg-2">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Главная</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="projects.html">Проекты</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="services.html">Услуги и цены</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html">Контакты</a>
+            </li>
+          </ul>
+
+          <div class="d-flex flex-column flex-lg-row align-items-lg-center gap-2 gap-xl-3">
+            <a href="tel:+996555789012" class="header-phone-link me-lg-1">
+              <i class="bi bi-telephone text-gold me-2"></i>+996 (555) 78-90-12
+            </a>
+            <button type="button" class="btn-arch-outline btn-arch-sm" data-bs-toggle="modal" data-bs-target="#quickLeadModal">
+              Обсудить проект
+            </button>
+            <a href="cabinet.html" class="btn-arch-outline btn-arch-sm active-cabinet-btn" id="headerCabinetBtn">
+              <i class="bi bi-person text-gold"></i>
+              <span class="cabinet-btn-label">Личный кабинет</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ==================== ЗАГОЛОВОК ==================== -->
+    <section class="page-banner-arch arch-grid-section" style="padding: 8.5rem 0 3rem;">
+      <div class="arch-grid-lines" aria-hidden="true">
+        <span></span><span></span><span></span><span></span>
+      </div>
+      <div class="section-bg-number" aria-hidden="true">05</div>
+
+      <div class="container">
+        <nav aria-label="breadcrumb" class="arch-breadcrumb mb-2">
+          <ol class="breadcrumb mb-0 small text-uppercase font-display" style="letter-spacing: 0.14em;">
+            <li class="breadcrumb-item"><a href="index.html" class="text-muted">Главная</a></li>
+            <li class="breadcrumb-item active text-gold" aria-current="page">Личный кабинет</li>
+          </ol>
+        </nav>
+        <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-end gap-3">
+          <div>
+            <h1 class="display-5 mb-1">ЛИЧНЫЙ КАБИНЕТ И 3D-МОНИТОРИНГ</h1>
+            <p class="small mb-0">Контроль стадий проектирования, согласование этапов и интерактивная 3D-модель вашего объекта.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 1. ЭКРАН АВТОРИЗАЦИИ / РЕГИСТРАЦИИ ==================== -->
+    <section class="py-5 bg-arch-main arch-grid-section" id="authSection">
+      <div class="arch-grid-lines" aria-hidden="true">
+        <span></span><span></span><span></span><span></span>
+      </div>
+
+      <div class="container py-4">
+        <div class="row justify-content-center">
+          <div class="col-lg-6 col-xl-5">
+            <div class="bg-arch-dark border border-gold p-4 p-md-5">
+              <!-- Вкладки Вход / Регистрация -->
+              <div class="d-flex border-bottom border-arch mb-4" role="tablist">
+                <button type="button" class="filter-btn-arch active flex-fill border-0" id="tabBtnLogin" data-tab="login" role="tab" aria-selected="true">Вход</button>
+                <button type="button" class="filter-btn-arch flex-fill border-0" id="tabBtnRegister" data-tab="register" role="tab" aria-selected="false">Регистрация</button>
+              </div>
+
+              <!-- Форма Входа -->
+              <form id="loginForm" novalidate>
+                <div class="mb-3">
+                  <label for="loginEmail" class="form-label small text-muted">Email *</label>
+                  <input type="email" class="form-control arch-input" id="loginEmail" placeholder="client@alatoo-arch.kg" required>
+                </div>
+                <div class="mb-4">
+                  <label for="loginPassword" class="form-label small text-muted">Пароль *</label>
+                  <input type="password" class="form-control arch-input" id="loginPassword" placeholder="••••••••" required>
+                </div>
+                <button type="submit" class="btn-arch w-100 mb-3">Войти в кабинет</button>
+                <div class="alert alert-danger bg-transparent border border-danger text-danger small d-none mb-3" id="loginErrorBox" role="alert"></div>
+              </form>
+
+              <!-- Форма Регистрации -->
+              <form id="registerForm" class="d-none" novalidate>
+                <div class="mb-3">
+                  <label for="regName" class="form-label small text-muted">Имя клиента *</label>
+                  <input type="text" class="form-control arch-input" id="regName" placeholder="Например: Азамат Токтогулов" required>
+                </div>
+                <div class="mb-3">
+                  <label for="regPhone" class="form-label small text-muted">Телефон (+996) *</label>
+                  <input type="tel" class="form-control arch-input" id="regPhone" placeholder="+996 (555) 12-34-56" required>
+                </div>
+                <div class="mb-3">
+                  <label for="regEmail" class="form-label small text-muted">Email *</label>
+                  <input type="email" class="form-control arch-input" id="regEmail" placeholder="name@domain.kg" required>
+                </div>
+                <div class="mb-4">
+                  <label for="regPassword" class="form-label small text-muted">Пароль (от 6 символов) *</label>
+                  <input type="password" class="form-control arch-input" id="regPassword" placeholder="••••••••" required>
+                </div>
+                <button type="submit" class="btn-arch w-100 mb-3" id="btnRegisterSubmit">Создать аккаунт</button>
+                <div class="alert alert-danger bg-transparent border border-danger text-danger small d-none mb-3" id="registerErrorBox" role="alert"></div>
+              </form>
+
+              <!-- Google Auth -->
+              <button type="button" class="btn-arch-outline w-100" id="btnGoogleLogin">
+                <i class="bi bi-google"></i>
+                <span>Войти через Google</span>
+              </button>
+              <div class="alert alert-danger bg-transparent border border-danger text-danger small d-none mt-3 mb-0" id="authErrorBox" role="alert"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 2. КАБИНЕТ КЛИЕНТА И ПАНЕЛЬ АДМИНА ==================== -->
+    <section class="py-5 bg-arch-main arch-grid-section d-none" id="dashboardSection">
+      <div class="arch-grid-lines" aria-hidden="true">
+        <span></span><span></span><span></span><span></span>
+      </div>
+
+      <div class="container">
+        <!-- Панель пользователя -->
+        <div class="bg-arch-dark border border-arch p-3 p-md-4 mb-4 d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-3">
+          <div class="d-flex align-items-center gap-3">
+            <div class="border border-gold p-3 text-gold bg-arch-card">
+              <i class="bi bi-person-badge fs-4"></i>
+            </div>
+            <div>
+              <div class="d-flex align-items-center gap-2 flex-wrap">
+                <h2 class="h5 mb-0" id="dashUserName">Пользователь</h2>
+                <span class="badge bg-arch-card border border-gold text-gold font-display" id="dashUserRoleBadge">КЛИЕНТ</span>
+              </div>
+              <div class="small text-muted" id="dashUserEmail">email@alatoo-arch.kg</div>
+            </div>
+          </div>
+
+          <div class="d-flex flex-wrap gap-2">
+            <button type="button" class="btn-arch btn-arch-sm" data-bs-toggle="modal" data-bs-target="#newOrderModal">
+              <i class="bi bi-plus-lg"></i> Новый заказ на проектирование
+            </button>
+            <button type="button" class="btn-arch-outline btn-arch-sm" id="btnLogout">
+              <i class="bi bi-box-arrow-right"></i> Выйти
+            </button>
+          </div>
+        </div>
+
+        <!-- Вкладки: Клиент / Админ -->
+        <div class="d-flex flex-wrap gap-2 mb-4">
+          <button type="button" class="filter-btn-arch active" id="navTabClient">
+            <i class="bi bi-box me-1"></i> Мои заказы и 3D-мониторинг
+          </button>
+          <button type="button" class="filter-btn-arch d-none" id="navTabAdmin">
+            <i class="bi bi-sliders me-1"></i> Управление проектами (Админ)
+          </button>
+        </div>
+
+        <!-- ==================== ВКЛАДКА КЛИЕНТА ==================== -->
+        <div id="clientWorkspace">
+          <div class="row g-4">
+            <!-- Список заказов слева -->
+            <div class="col-lg-4">
+              <div class="bg-arch-dark border border-arch p-3 h-100">
+                <div class="d-flex justify-content-between align-items-center pb-3 mb-3 border-bottom border-arch">
+                  <span class="arch-eyebrow mb-0">МОИ ЗАКАЗЫ И СМЕТЫ</span>
+                  <span class="small text-muted" id="ordersCountLabel">0</span>
+                </div>
+                <div id="clientOrdersList" class="d-flex flex-column gap-3">
+                  <!-- Список заказов рендерится JS -->
+                </div>
+              </div>
+            </div>
+
+            <!-- Интерактивный 3D-вьюпорт + Прогресс справа -->
+            <div class="col-lg-8">
+              <div class="bg-arch-dark border border-gold p-3 p-md-4 mb-4">
+                <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-2 mb-3">
+                  <div>
+                    <span class="arch-eyebrow d-block mb-1" id="activeOrderMeta">ВЫБЕРИТЕ ПРОЕКТ</span>
+                    <h3 class="h4 mb-0" id="activeOrderTitle">—</h3>
+                  </div>
+                  <div class="d-flex flex-wrap gap-2">
+                    <button type="button" class="btn-arch-outline btn-arch-sm" id="btnToggleWireframe" title="Каркасный режим чертежа">
+                      <i class="bi bi-grid-3x3"></i> Wireframe
+                    </button>
+                    <button type="button" class="btn-arch-outline btn-arch-sm" id="btnToggleRotate" title="Автовращение 3D-модели">
+                      <i class="bi bi-arrow-repeat"></i> Вращение
+                    </button>
+                    <button type="button" class="btn-arch-outline btn-arch-sm" id="btnResetCamera" title="Сбросить камеру">
+                      <i class="bi bi-camera"></i> Сброс
+                    </button>
+                  </div>
+                </div>
+
+                <!-- 3D Вьюпорт Three.js -->
+                <div class="viewport-3d-wrap position-relative border border-arch" id="building3DCanvasWrap" style="background: #1A1A1A;">
+                  <div class="position-absolute bottom-0 start-0 p-2 px-3 small text-muted" style="pointer-events: none; z-index: 5; background: rgba(25,25,25,0.72);">
+                    <i class="bi bi-mouse text-gold me-1"></i> ЛКМ — вращение &bull; Колесо — зум &bull; ПКМ — панорама
+                  </div>
+                </div>
+              </div>
+
+              <!-- Панель прогресса и согласования -->
+              <div class="bg-arch-dark border border-arch p-4" id="stageDetailsPanel">
+                <div class="d-flex flex-column flex-sm-row justify-content-between align-items-sm-center gap-2 mb-3">
+                  <div>
+                    <span class="arch-eyebrow d-block mb-1" id="stageBadgeTitle">СТАДИЯ 1 ИЗ 4</span>
+                    <h4 class="h5 mb-0" id="stageNameText">Фундамент и нулевой цикл</h4>
+                  </div>
+                  <div class="text-sm-end">
+                    <span class="h4 text-gold font-display mb-0" id="stagePercentText">25%</span>
+                    <div class="small text-muted">Обновлено: <span id="stageUpdatedDate">—</span></div>
+                  </div>
+                </div>
+
+                <!-- Шкала прогресса 4 стадии -->
+                <div class="progress bg-arch-card mb-3" style="height: 10px;">
+                  <div class="progress-bar" id="stageProgressBar" role="progressbar" style="width: 25%; background-color: #C5A47E;"></div>
+                </div>
+
+                <div class="row g-2 text-center small mb-4">
+                  <div class="col-3"><span class="d-block py-1 border border-arch stage-step-pill" data-stage="1">1. Фундамент</span></div>
+                  <div class="col-3"><span class="d-block py-1 border border-arch stage-step-pill" data-stage="2">2. Каркас</span></div>
+                  <div class="col-3"><span class="d-block py-1 border border-arch stage-step-pill" data-stage="3">3. Фасады</span></div>
+                  <div class="col-3"><span class="d-block py-1 border border-arch stage-step-pill" data-stage="4">4. Готово</span></div>
+                </div>
+
+                <p class="small mb-3" id="stageDescriptionText">
+                  Размеченная площадка участка с золотыми осями, котлован и бетонная фундаментная плита со сваями.
+                </p>
+
+                <div class="p-3 bg-arch-card border border-arch mb-4">
+                  <div class="small text-gold font-display mb-1" style="letter-spacing: 0.12em;">КОММЕНТАРИЙ АРХИТЕКТОРА:</div>
+                  <p class="small text-white mb-0" id="stageArchitectComment">—</p>
+                </div>
+
+                <div class="d-flex flex-wrap justify-content-between align-items-center gap-3">
+                  <div class="d-flex flex-wrap gap-2">
+                    <button type="button" class="btn-arch btn-arch-sm" id="btnApproveStage">
+                      <i class="bi bi-check2-circle"></i> Согласовать текущий этап
+                    </button>
+                    <a href="#" target="_blank" rel="noopener noreferrer" class="btn-arch-outline btn-arch-sm d-none" id="btnDownloadPdf">
+                      <i class="bi bi-file-earmark-pdf"></i> PDF-альбом чертежей
+                    </a>
+                  </div>
+                  <span class="small text-gold d-none" id="stageApprovedBadge">
+                    <i class="bi bi-patch-check-fill me-1"></i> Этап согласован вами
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ==================== ВКЛАДКА АДМИНА / АРХИТЕКТОРА ==================== -->
+        <div id="adminWorkspace" class="d-none">
+          <!-- Живой 3D-редактор параметров заказа -->
+          <div class="bg-arch-dark border border-gold p-4 mb-4 d-none" id="admin3DEditorCard">
+            <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-2 pb-3 mb-4 border-bottom border-arch">
+              <div>
+                <span class="arch-eyebrow mb-1">REAL-TIME 3D КОНФИГУРАТОР</span>
+                <h3 class="h5 mb-0" id="editOrderTitleDisplay">Выберите заказ в таблице ниже</h3>
+              </div>
+              <div class="d-flex flex-wrap gap-2">
+                <button type="button" class="btn-arch-outline btn-arch-sm" id="btnAdminWireframe">
+                  <i class="bi bi-grid-3x3"></i> Wireframe
+                </button>
+                <button type="button" class="btn-arch-outline btn-arch-sm" id="btnAdminRotate">
+                  <i class="bi bi-arrow-repeat"></i> Вращение
+                </button>
+                <button type="button" class="btn-arch-outline btn-arch-sm" id="btnAdminResetCam">
+                  <i class="bi bi-camera"></i> Сброс
+                </button>
+              </div>
+            </div>
+
+            <div class="row g-4 align-items-stretch">
+              <!-- Живое 3D-окно предпросмотра -->
+              <div class="col-lg-6">
+                <div class="viewport-3d-wrap viewport-3d-admin position-relative border border-arch" id="admin3DCanvasWrap" style="background: #1A1A1A;">
+                  <div class="position-absolute top-0 start-0 p-2 px-3 small text-gold font-display" style="pointer-events: none; z-index: 5; background: rgba(25,25,25,0.78); letter-spacing: 0.12em;">
+                    LIVE PREVIEW
+                  </div>
+                </div>
+              </div>
+
+              <!-- Форма параметров 3D-модели -->
+              <div class="col-lg-6">
+                <form id="adminEditOrderForm">
+                  <input type="hidden" id="editOrderId">
+
+                  <div class="row g-3 mb-3">
+                    <div class="col-12 col-sm-6">
+                      <label for="editOrderFloors" class="form-label small text-muted">Этажность (1–5 эт.)</label>
+                      <input type="number" class="form-control arch-input" id="editOrderFloors" min="1" max="5" step="1" value="2" required>
+                    </div>
+                    <div class="col-12 col-sm-6">
+                      <label for="editOrderArea" class="form-label small text-muted">Общая площадь (м²)</label>
+                      <input type="number" class="form-control arch-input" id="editOrderArea" min="50" max="2500" step="10" required>
+                    </div>
+                  </div>
+
+                  <div class="row g-3 mb-3">
+                    <div class="col-12 col-sm-6">
+                      <label for="editOrderStyle" class="form-label small text-muted">Стиль / материал фасада</label>
+                      <select class="form-select arch-select" id="editOrderStyle">
+                        <option value="modern-glass">Modern Glass (Стекло и металл)</option>
+                        <option value="concrete-minimal">Concrete Minimal (Бетон)</option>
+                        <option value="wood-chalet">Wood Chalet (Дерево / Шале)</option>
+                        <option value="classic-stone">Classic Stone (Травертин)</option>
+                      </select>
+                    </div>
+                    <div class="col-12 col-sm-6">
+                      <label for="editOrderRoof" class="form-label small text-muted">Тип кровли</label>
+                      <select class="form-select arch-select" id="editOrderRoof">
+                        <option value="flat">Плоская с парапетом (flat)</option>
+                        <option value="pitched">Скатная кровля (pitched)</option>
+                        <option value="terrace">Терраса с перголой (terrace)</option>
+                      </select>
+                    </div>
+                  </div>
+
+                  <div class="row g-3 mb-3 align-items-center">
+                    <div class="col-md-6">
+                      <label for="editOrderStage" class="form-label small text-muted">Стадия строительства</label>
+                      <select class="form-select arch-select" id="editOrderStage">
+                        <option value="1">1 — Фундамент (25%)</option>
+                        <option value="2">2 — Каркас и перекрытия (50%)</option>
+                        <option value="3">3 — Фасады и остекление (75%)</option>
+                        <option value="4">4 — Готовый объект и свет (100%)</option>
+                      </select>
+                    </div>
+                    <div class="col-md-6">
+                      <div class="d-flex justify-content-between align-items-center mb-2">
+                        <label for="editOrderProgress" class="form-label small text-muted mb-0">Прогресс стройки</label>
+                        <span class="small text-gold font-display fw-bold" id="editOrderProgressLabel">25%</span>
+                      </div>
+                      <input type="range" class="arch-range" id="editOrderProgress" min="0" max="100" step="5" value="25">
+                    </div>
+                  </div>
+
+                  <div class="mb-3">
+                    <label for="editOrderPdf" class="form-label small text-muted">Ссылка на PDF-альбом чертежей</label>
+                    <input type="url" class="form-control arch-input" id="editOrderPdf" placeholder="https://alatoo-arch.kg/docs/project.pdf">
+                  </div>
+
+                  <div class="mb-3">
+                    <label for="editOrderComment" class="form-label small text-muted">Комментарий архитектора</label>
+                    <textarea class="form-control arch-input" id="editOrderComment" rows="2"></textarea>
+                  </div>
+
+                  <div class="d-flex flex-wrap align-items-center gap-3">
+                    <button type="submit" class="btn-arch flex-grow-1" id="btnAdminSaveOrder">
+                      <i class="bi bi-cloud-check"></i> Сохранить изменения
+                    </button>
+                    <span class="small text-gold d-none" id="adminSaveStatus">
+                      <i class="bi bi-check2-circle me-1"></i> Сохранено в Firestore
+                    </span>
+                  </div>
+                </form>
+              </div>
+            </div>
+          </div>
+
+          <!-- Таблица всех заказов -->
+          <div class="bg-arch-dark border border-arch p-4 mb-4">
+            <div class="d-flex justify-content-between align-items-center mb-3 flex-wrap gap-2">
+              <div>
+                <span class="arch-eyebrow mb-1">ПАНЕЛЬ АРХИТЕКТОРА</span>
+                <h3 class="h5 mb-0">ВСЕ ЗАКАЗЫ КЛИЕНТОВ</h3>
+              </div>
+            </div>
+
+            <div class="table-responsive">
+              <table class="table table-dark table-bordered border-arch align-middle small mb-0">
+                <thead>
+                  <tr class="text-gold font-display" style="letter-spacing: 0.1em;">
+                    <th>ID</th>
+                    <th>Клиент</th>
+                    <th>Объект</th>
+                    <th>Параметры</th>
+                    <th>Стадия</th>
+                    <th>Прогресс</th>
+                    <th>Действие</th>
+                  </tr>
+                </thead>
+                <tbody id="adminOrdersTableBody">
+                  <!-- Рендерится JS -->
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- Таблица заявок с сайта (коллекция leads) -->
+          <div class="bg-arch-dark border border-arch p-4">
+            <span class="arch-eyebrow mb-1">КОЛЛЕКЦИЯ LEADS</span>
+            <h3 class="h5 mb-3">ВХОДЯЩИЕ ЗАЯВКИ И РАСЧЕТЫ С САЙТА</h3>
+
+            <div class="table-responsive">
+              <table class="table table-dark table-bordered border-arch align-middle small mb-0">
+                <thead>
+                  <tr class="text-gold font-display" style="letter-spacing: 0.1em;">
+                    <th>Номер</th>
+                    <th>Имя</th>
+                    <th>Телефон</th>
+                    <th>Тип объекта</th>
+                    <th>Комментарий / Смета</th>
+                    <th>Источник</th>
+                    <th>Дата</th>
+                  </tr>
+                </thead>
+                <tbody id="adminLeadsTableBody">
+                  <!-- Рендерится JS -->
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="arch-footer">
+    <div class="container">
+      <div class="row g-4 pb-5 border-bottom border-arch">
+        <div class="col-lg-4">
+          <a class="brand-logo mb-3" href="index.html">
+            <span class="brand-square"></span>
+            <span>
+              <span class="brand-name">ALA-TOO ARCH</span>
+              <span class="brand-sub">Архитектура &amp; Интерьеры</span>
+            </span>
+          </a>
+          <p class="small mb-0">
+            Архитектурное бюро полного цикла в Бишкеке. Проектируем частные резиденции, коммерческую недвижимость и интерьеры по стандартам СНиП КР.
+          </p>
+        </div>
+
+        <div class="col-6 col-lg-2">
+          <h4 class="h6 mb-3 text-gold">Разделы</h4>
+          <ul class="list-unstyled footer-links mb-0">
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="projects.html">Проекты</a></li>
+            <li><a href="services.html">Услуги и цены</a></li>
+            <li><a href="contact.html">Контакты</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-lg-3">
+          <h4 class="h6 mb-3 text-gold">Офис в Бишкеке</h4>
+          <ul class="list-unstyled small text-muted mb-0 d-flex flex-column gap-2">
+            <li><i class="bi bi-geo-alt text-gold me-2"></i>пр. Чингиза Айтматова, 56, БЦ «Ала-Тоо», оф. 402</li>
+            <li><i class="bi bi-telephone text-gold me-2"></i><a href="tel:+996555789012">+996 (555) 78-90-12</a></li>
+            <li><i class="bi bi-envelope text-gold me-2"></i><a href="mailto:info@alatoo-arch.kg">info@alatoo-arch.kg</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-3">
+          <h4 class="h6 mb-3 text-gold">Мессенджеры и соцсети</h4>
+          <div class="d-flex gap-2 mb-3">
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-square-btn" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="https://wa.me/996555789012" target="_blank" rel="noopener noreferrer" class="social-square-btn" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+            <a href="https://t.me/alatoo_arch_kg" target="_blank" rel="noopener noreferrer" class="social-square-btn" aria-label="Telegram"><i class="bi bi-telegram"></i></a>
+          </div>
+          <p class="small mb-0">Пн–Пт: 09:00 – 19:00<br>Сб: по предварительной записи</p>
+        </div>
+      </div>
+
+      <div class="pt-4 d-flex flex-column flex-md-row justify-content-between align-items-center gap-2 small text-muted">
+        <span>&copy; 2026 ALA-TOO ARCH. Бишкек, Кыргызстан.</span>
+        <span>Лицензия на архитектурное проектирование КР</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== МОДАЛЬНОЕ ОКНО: НОВЫЙ ЗАКАЗ ==================== -->
+  <div class="modal fade arch-modal" id="newOrderModal" tabindex="-1" aria-labelledby="newOrderModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header px-4 py-3">
+          <h5 class="modal-title h6 mb-0" id="newOrderModalLabel">Новый заказ на проектирование</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Закрыть"></button>
+        </div>
+        <div class="modal-body p-4">
+          <form id="newOrderForm">
+            <div class="mb-3">
+              <label for="newOrderTitle" class="form-label small text-muted">Название объекта *</label>
+              <input type="text" class="form-control arch-input" id="newOrderTitle" placeholder="Например: Вилла в Кок-Жаре" required>
+            </div>
+            <div class="mb-3">
+              <label for="newOrderType" class="form-label small text-muted">Тип объекта *</label>
+              <select class="form-select arch-select" id="newOrderType">
+                <option value="house">Частный дом / Вилла</option>
+                <option value="commercial">Коммерческий БЦ</option>
+                <option value="cottage">Коттедж в Ала-Арче</option>
+              </select>
+            </div>
+            <div class="row g-3 mb-4">
+              <div class="col-6">
+                <label for="newOrderArea" class="form-label small text-muted">Площадь (м²) *</label>
+                <input type="number" class="form-control arch-input" id="newOrderArea" min="50" max="2500" value="320" required>
+              </div>
+              <div class="col-6">
+                <label for="newOrderFloors" class="form-label small text-muted">Этажность (1–5) *</label>
+                <input type="number" class="form-control arch-input" id="newOrderFloors" min="1" max="5" value="2" required>
+              </div>
+            </div>
+            <button type="submit" class="btn-arch w-100">Создать и сгенерировать 3D-модель</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== ГЛОБАЛЬНОЕ МОДАЛЬНОЕ ОКНО БЫСТРОЙ ЗАЯВКИ ==================== -->
+  <div class="modal fade arch-modal" id="quickLeadModal" tabindex="-1" aria-labelledby="quickLeadModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header px-4 py-3">
+          <h5 class="modal-title h6 mb-0" id="quickLeadModalLabel">Обсудить проект с архитектором</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Закрыть"></button>
+        </div>
+        <div class="modal-body p-4">
+          <div id="modalLeadFormWrap">
+            <form id="quickLeadForm" novalidate>
+              <div class="mb-3">
+                <label for="modalLeadName" class="form-label small text-muted">Ваше имя *</label>
+                <input type="text" class="form-control arch-input" id="modalLeadName" placeholder="Например: Тимур" required>
+                <div class="invalid-feedback small">Укажите ваше имя (минимум 2 символа).</div>
+              </div>
+              <div class="mb-3">
+                <label for="modalLeadPhone" class="form-label small text-muted">Телефон (Кыргызстан) *</label>
+                <input type="tel" class="form-control arch-input" id="modalLeadPhone" placeholder="+996 (555) 00-00-00" required>
+                <div class="invalid-feedback small">Введите корректный номер в формате +996 XXX XX-XX-XX.</div>
+              </div>
+              <div class="mb-4">
+                <label for="modalLeadComment" class="form-label small text-muted">Кратко о задаче</label>
+                <textarea class="form-control arch-input" id="modalLeadComment" rows="3" placeholder="Участок, площадь, желаемые сроки..."></textarea>
+              </div>
+              <button type="submit" class="btn-arch w-100">Отправить заявку</button>
+            </form>
+          </div>
+          <div id="modalLeadSuccessWrap" class="text-center py-4 d-none">
+            <i class="bi bi-check2-square text-gold fs-1 d-block mb-3"></i>
+            <h5 class="h5 mb-2">Заявка принята</h5>
+            <p class="small mb-3">Номер обращения: <strong class="text-gold" id="modalLeadTicketNum">ARCH-2026-0000</strong><br>Главный архитектор свяжется с вами в течение 30 минут.</p>
+            <button type="button" class="btn-arch-outline btn-arch-sm" data-bs-dismiss="modal">Закрыть</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap 5.3.3 Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Three.js r128 + OrbitControls -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+  <!-- Общая логика сайта -->
+  <script src="js/script.js"></script>
+  <!-- Логика кабинета, Firebase и 3D-генератора -->
+  <script type="module" src="js/cabinet.js"></script>
+</body>
+</html>
